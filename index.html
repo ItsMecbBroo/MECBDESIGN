@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Miguel Camacho - Diseñador gráfico y desarrollador web. Especializado en diseño UI/UX, motion graphics y desarrollo web creativo.">
+  <meta name="keywords" content="diseño gráfico, UI/UX, motion graphics, desarrollo web, Adobe Creative Suite, Miguel Camacho">
+  <meta name="author" content="Miguel Camacho">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mecbdesign.com/">
+  <meta property="og:title" content="MecbDesign - Miguel Camacho">
+  <meta property="og:description" content="Diseñador gráfico y desarrollador web creativo">
+  <meta property="og:image" content="img/logo.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://mecbdesign.com/">
+  <meta property="twitter:title" content="MecbDesign - Miguel Camacho">
+  <meta property="twitter:description" content="Diseñador gráfico y desarrollador web creativo">
+  <meta property="twitter:image" content="img/logo.png">
+
+  <title>MecbDesign - Miguel Camacho | Diseñador Gráfico & Desarrollador Web</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Decalotype&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="img/logo.png">
+  
+  <!-- Preload critical resources -->
+  <link rel="preload" href="img/fondo.jpg" as="image">
+  <link rel="preload" href="fonts/Decalotype-Regular.ttf" as="font" type="font/ttf" crossorigin>
+</head>
+
+<body>
+  <!-- Loading screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-spinner"></div>
+    <p>Cargando...</p>
+  </div>
+
+  <header>
+    <div class="contenedor-header">
+      <img src="img/logo.png" alt="Logo de MecbDesign" class="logo">
+
+      <nav class="nav-principal" id="nav" role="navigation" aria-label="Navegación principal">
+        <a href="#sobremi" aria-label="Ir a sección Sobre mí">Sobre mí</a>
+        <a href="#habilidades" aria-label="Ir a sección Habilidades">Habilidades</a>
+        <a href="#proyectos" aria-label="Ir a sección Proyectos">Proyectos</a>
+        <a href="#galeria" aria-label="Ir a sección Galería">Galería</a>
+        <a href="#contacto" aria-label="Ir a sección Contacto">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main role="main">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-greeting">¡Hola, soy</span>
+          <span class="hero-name">Miguel Camacho!</span>
+        </h1>
+        <p class="hero-subtitle">Diseñador gráfico y creador de contenido creativo</p>
+        <div class="hero-buttons">
+          <a href="#sobremi" class="btn-primary">Conoce mi trabajo</a>
+          <button class="btn-secondary" id="manual-btn">
+            <span class="btn-icon">📄</span>
+            Ver Manual De Identidad
+          </button>
+          <a href="https://www.behance.net/mecbdesing" class="btn-primary" target="_blank" rel="noopener noreferrer">Mi trabajo a más detalle</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Sobre mí Section -->
+    <section id="sobremi" class="fade-in seccion">
+      <div class="container">
+        <div class="bloque-titulo">
+          <h2>Sobre mí</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <p>Soy un diseñador gráfico apasionado por crear experiencias visuales memorables. Mi enfoque combina creatividad, funcionalidad y atención al detalle para desarrollar soluciones que conecten con las audiencias.</p>
+            <p>Actualmente estoy expandiendo mis habilidades hacia el desarrollo web, buscando llevar mis ideas creativas al siguiente nivel y crear experiencias digitales únicas.</p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">Años de experiencia</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100+</span>
+              <span class="stat-label">Proyectos completados</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Satisfacción del cliente</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades Section -->
+    <section id="habilidades" class="fade-in seccion">
+      <div class="container">
+        <div class="bloque-titulo">
+          <h2>Mis habilidades</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="ui-ux">
+            <div class="skill-icon">🎨</div>
+            <h3>Diseño UI/UX</h3>
+            <p>Interfaces intuitivas y experiencias de usuario excepcionales</p>
+            <div class="skill-level">
+              <div class="skill-bar" data-level="95"></div>
+            </div>
+          </div>
+          
+          <div class="skill-card" data-skill="graphic">
+            <div class="skill-icon">🧠</div>
+            <h3>Diseño Gráfico</h3>
+            <p>Creación de identidades visuales y material promocional</p>
+            <div class="skill-level">
+              <div class="skill-bar" data-level="100"></div>
+            </div>
+          </div>
+          
+          <div class="skill-card" data-skill="social">
+            <div class="skill-icon">📲</div>
+            <h3>Social Media</h3>
+            <p>Contenido atractivo para redes sociales y marketing digital</p>
+            <div class="skill-level">
+              <div class="skill-bar" data-level="100"></div>
+            </div>
+          </div>
+          
+          <div class="skill-card" data-skill="video">
+            <div class="skill-icon">🎞️</div>
+            <h3>Edición de Videos</h3>
+            <p>Producción y post-producción de contenido audiovisual</p>
+            <div class="skill-level">
+              <div class="skill-bar" data-level="100"></div>
+            </div>
+          </div>
+          
+          <div class="skill-card" data-skill="motion">
+            <div class="skill-icon">⚡</div>
+            <h3>Motion Graphics</h3>
+            <p>Animaciones y efectos visuales dinámicos</p>
+            <div class="skill-level">
+              <div class="skill-bar" data-level="70"></div>
+            </div>
+          </div>
+          
+          <div class="skill-card" data-skill="web">
+            <div class="skill-icon">💻</div>
+            <h3>Desarrollo Web</h3>
+            <p>Creación de sitios web modernos y responsivos</p>
+            <div class="skill-level">
+              <div class="skill-bar" data-level="90"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Herramientas Section -->
+    <section id="proyectos" class="fade-in seccion">
+      <div class="container">
+        <div class="bloque-titulo">
+          <h2>Herramientas que domino</h2>
+        </div>
+
+        <div class="tools-grid">
+          <div class="tool-card" data-tool="photoshop">
+            <div class="tool-header">
+              <img src="img/icons/photoshop.png" alt="Adobe Photoshop" class="tool-icon" loading="lazy">
+              <h3>Adobe Photoshop</h3>
+            </div>
+            <div class="tool-skills">
+              <span class="skill-tag">Montajes</span>
+              <span class="skill-tag">Collages</span>
+              <span class="skill-tag">Edición Fotográfica</span>
+              <span class="skill-tag">Pósters</span>
+            </div>
+            <div class="tool-progress">
+              <div class="progress-bar" data-progress="100"></div>
+            </div>
+          </div>
+
+          <div class="tool-card" data-tool="illustrator">
+            <div class="tool-header">
+              <img src="img/icons/illustrator.png" alt="Adobe Illustrator" class="tool-icon" loading="lazy">
+              <h3>Adobe Illustrator</h3>
+            </div>
+            <div class="tool-skills">
+              <span class="skill-tag">Diseños publicitarios</span>
+              <span class="skill-tag">Social media</span>
+              <span class="skill-tag">Diseño Gráfico</span>
+              <span class="skill-tag">Logotipos</span>
+            </div>
+            <div class="tool-progress">
+              <div class="progress-bar" data-progress="95"></div>
+            </div>
+          </div>
+
+          <div class="tool-card" data-tool="premiere">
+            <div class="tool-header">
+              <img src="img/icons/premierepro.png" alt="Adobe Premiere Pro" class="tool-icon" loading="lazy">
+              <h3>Adobe Premiere Pro</h3>
+            </div>
+            <div class="tool-skills">
+              <span class="skill-tag">Social media</span>
+              <span class="skill-tag">Podcasts</span>
+              <span class="skill-tag">Videos Cinematográficos</span>
+              <span class="skill-tag">Edición</span>
+            </div>
+            <div class="tool-progress">
+              <div class="progress-bar" data-progress="80"></div>
+            </div>
+          </div>
+
+          <div class="tool-card" data-tool="aftereffects">
+            <div class="tool-header">
+              <img src="img/icons/aftereffects.png" alt="Adobe After Effects" class="tool-icon" loading="lazy">
+              <h3>Adobe After Effects</h3>
+            </div>
+            <div class="tool-skills">
+              <span class="skill-tag">Animación</span>
+              <span class="skill-tag">Motion Graphics</span>
+              <span class="skill-tag">Efectos de Video</span>
+              <span class="skill-tag">Compositing</span>
+            </div>
+            <div class="tool-progress">
+              <div class="progress-bar" data-progress="65"></div>
+            </div>
+          </div>
+
+          <div class="tool-card" data-tool="figma">
+            <div class="tool-header">
+              <img src="img/icons/figma.png" alt="Figma" class="tool-icon" loading="lazy">
+              <h3>Figma</h3>
+            </div>
+            <div class="tool-skills">
+              <span class="skill-tag">UI/UX</span>
+              <span class="skill-tag">Diseño atractivo</span>
+              <span class="skill-tag">Creatividad</span>
+            </div>
+            <div class="tool-progress">
+              <div class="progress-bar" data-progress="80"></div>
+            </div>
+          </div>
+
+          <div class="tool-card" data-tool="programacion">
+            <div class="tool-header">
+              <img src="img/icons/programacion.png" alt="Programación Web" class="tool-icon" loading="lazy">
+              <h3>Programación Web</h3>
+            </div>
+            <div class="tool-skills">
+              <span class="skill-tag">Webs Sites</span>
+              <span class="skill-tag">Webs Ecommerce</span>
+              <span class="skill-tag">Webs Corporativas</span>
+              <span class="skill-tag">Webs Portafolio</span>
+            </div>
+            <div class="tool-progress">
+              <div class="progress-bar" data-progress="90"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería Section -->
+    <section id="galeria" class="seccion">
+      <div class="container">
+        <div class="bloque-titulo">
+          <h2>Galería de Proyectos</h2>
+        </div>
+        
+        <div class="portfolio-grid">
+          <div class="portfolio-item" data-category="branding">
+            <h3>Logofolio</h3>
+            <div class="slider" role="region" aria-label="Galería LogoFolio">
+              <button class="btn-prev" aria-label="Imagen anterior">←</button>
+              <div class="slider-track">
+                <img src="img/slider1/diseño14.jpg" alt="Logo 1" loading="lazy">
+                <img src="img/slider1/diseño13.jpg" alt="Logo 2" loading="lazy">
+                <img src="img/slider1/diseño12.jpg" alt="Logo 3" loading="lazy">
+                <img src="img/slider1/diseño4.jpg" alt="Logo 4" loading="lazy">
+                <img src="img/slider1/diseño5.jpg" alt="Logo 5" loading="lazy">
+                <img src="img/slider1/diseño6.jpg" alt="Logo 6" loading="lazy">
+                <img src="img/slider1/diseño7.jpg" alt="Logo 7" loading="lazy">
+                <img src="img/slider1/diseño8.jpg" alt="Logo 8" loading="lazy">
+                <img src="img/slider1/diseño9.jpg" alt="Logo 9" loading="lazy">
+                <img src="img/slider1/diseño10.jpg" alt="Logo 10" loading="lazy">
+                <img src="img/slider1/diseño11.jpg" alt="Logo 11" loading="lazy">
+                <img src="img/slider1/diseño3.jpg" alt="Logo 12" loading="lazy">
+                <img src="img/slider1/diseño2.jpg" alt="Logo 13" loading="lazy">
+                <img src="img/slider1/diseño1.jpg" alt="Logo 14" loading="lazy">
+              </div>
+              <button class="btn-next" aria-label="Siguiente imagen">→</button>
+              <div class="slider-dots" role="tablist"></div>
+            </div>
+          </div>
+
+          <div class="portfolio-item" data-category="branding">
+            <h3>Social Media Tecnología</h3>
+            <div class="slider" role="region" aria-label="Diseño Tecnología">
+              <button class="btn-prev" aria-label="Imagen anterior">←</button>
+              <div class="slider-track">
+                <img src="img/slider2/diseño1.jpg" alt="Diseño Tecnología 1" loading="lazy">
+                <img src="img/slider2/diseño2.jpg" alt="Diseño Tecnología 2" loading="lazy">
+                <img src="img/slider2/diseño3.jpg" alt="Diseño Tecnología 3" loading="lazy">
+                <img src="img/slider2/diseño4.jpg" alt="Diseño Tecnología 4" loading="lazy">
+                <img src="img/slider2/diseño5.jpg" alt="Diseño Tecnología 5" loading="lazy">
+                <img src="img/slider2/diseño6.jpg" alt="Diseño Tecnología 6" loading="lazy">
+                <img src="img/slider2/diseño7.jpg" alt="Diseño Tecnología 7" loading="lazy">
+                <img src="img/slider2/diseño8.jpg" alt="Diseño Tecnología 8" loading="lazy">
+                <img src="img/slider2/diseño9.jpg" alt="Diseño Tecnología 9" loading="lazy">
+              </div>
+              <button class="btn-next" aria-label="Siguiente imagen">→</button>
+              <div class="slider-dots" role="tablist"></div>
+            </div>
+          </div>
+
+          <div class="portfolio-item" data-category="marketing">
+            <h3>Social Media Salud</h3>
+            <div class="slider" role="region" aria-label="Galería Social Media Salud">
+              <button class="btn-prev" aria-label="Imagen anterior">←</button>
+              <div class="slider-track">
+                <img src="img/slider3/diseño1.jpg" alt="Galería Social Media Salud 1" loading="lazy">
+                <img src="img/slider3/diseño2.jpg" alt="Galería Social Media Salud 2" loading="lazy">
+                <img src="img/slider3/diseño3.jpg" alt="Galería Social Media Salud 3" loading="lazy">
+                <img src="img/slider3/diseño4.jpg" alt="Galería Social Media Salud 4" loading="lazy">
+                <img src="img/slider3/diseño5.jpg" alt="Galería Social Media Salud 5" loading="lazy">
+                <img src="img/slider3/diseño6.jpg" alt="Galería Social Media Salud 6" loading="lazy">
+                <img src="img/slider3/diseño7.jpg" alt="Galería Social Media Salud 7" loading="lazy">
+                <img src="img/slider3/diseño8.jpg" alt="Galería Social Media Salud 8" loading="lazy">
+                <img src="img/slider3/diseño9.jpg" alt="Galería Social Media Salud 9" loading="lazy">
+                <img src="img/slider3/diseño10.jpg" alt="Galería Social Media Salud 10" loading="lazy">
+              </div>
+              <button class="btn-next" aria-label="Siguiente imagen">→</button>
+              <div class="slider-dots" role="tablist"></div>
+            </div>
+          </div>
+
+          <div class="portfolio-item" data-category="marketing">
+            <h3>Posters + Publicidad</h3>
+            <div class="slider" role="region" aria-label="Galería Poster + Publicidad">
+              <button class="btn-prev" aria-label="Imagen anterior">←</button>
+              <div class="slider-track">
+                <img src="img/slider4/diesño1.jpg" alt="Galería Poster + Publicidad 1" loading="lazy">
+                <img src="img/slider4/diesño2.jpg" alt="Galería Poster + Publicidad 2" loading="lazy">
+                <img src="img/slider4/diesño3.jpg" alt="Galería Poster + Publicidad 3" loading="lazy">
+                <img src="img/slider4/diesño4.jpg" alt="Galería Poster + Publicidad 4" loading="lazy">
+                <img src="img/slider4/diesño5.jpg" alt="Galería Poster + Publicidad 5" loading="lazy">
+                <img src="img/slider4/diesño6.jpg" alt="Galería Poster + Publicidad 6" loading="lazy">
+                <img src="img/slider4/diesño7.jpg" alt="Galería Poster + Publicidad 7" loading="lazy">
+                <img src="img/slider4/diesño8.jpg" alt="Galería Poster + Publicidad 8" loading="lazy">
+                <img src="img/slider4/diesño9.jpg" alt="Galería Poster + Publicidad 9" loading="lazy">
+                <img src="img/slider4/diesño10.jpg" alt="Galería Poster + Publicidad 10" loading="lazy">
+              </div>
+              <button class="btn-next" aria-label="Siguiente imagen">→</button>
+              <div class="slider-dots" role="tablist"></div>
+            </div>
+          </div>
+
+          <div class="portfolio-item" data-category="editing">
+            <h3>Montajes - Collages - Edición</h3>
+            <div class="slider" role="region" aria-label="Galería Montajes - Collages - Edición">
+              <button class="btn-prev" aria-label="Imagen anterior">←</button>
+              <div class="slider-track">
+                <img src="img/slider5/diesño1.jpg" alt="Montaje - Collage - Edición 1" loading="lazy">
+                <img src="img/slider5/diesño2.jpg" alt="Montaje - Collage - Edición 2" loading="lazy">
+                <img src="img/slider5/diesño3.jpg" alt="Montaje - Collage - Edición 3" loading="lazy">
+                <img src="img/slider5/diesño4.jpg" alt="Montaje - Collage - Edición 4" loading="lazy">
+                <img src="img/slider5/diesño5.jpg" alt="Montaje - Collage - Edición 5" loading="lazy">
+                <img src="img/slider5/diesño6.jpg" alt="Montaje - Collage - Edición 6" loading="lazy">
+                <img src="img/slider5/diesño7.jpg" alt="Montaje - Collage - Edición 7" loading="lazy">
+                <img src="img/slider5/diesño8.jpg" alt="Montaje - Collage - Edición 8" loading="lazy">
+                <img src="img/slider5/diesño9.jpg" alt="Montaje - Collage - Edición 9" loading="lazy">
+                <img src="img/slider5/diesño10.jpg" alt="Montaje - Collage - Edición 10" loading="lazy">
+              </div>
+              <button class="btn-next" aria-label="Siguiente imagen">→</button>
+              <div class="slider-dots" role="tablist"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="fade-in seccion">
+      <div class="container">
+        <div class="bloque-titulo">
+          <h2>¿Trabajamos juntos?</h2>
+        </div>
+        
+        <div class="contact-content">
+          <div class="contact-info">
+            <p class="contact-description">
+              ¿Tienes un proyecto en mente? Me encantaría escuchar sobre tu idea y ayudarte a hacerla realidad.
+            </p>
+            <div class="contact-email">
+              <span class="email-label">Email:</span>
+              <a href="mailto:itsmecbbroo@gmail.com" class="email-link">itsmecbbroo@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="social-links">
+            <h3>Sígueme en redes sociales</h3>
+            <div class="social-grid">
+              <a href="https://kuentro.ai" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Visitar Kuentro">
+                <span class="social-icon"><img src="img/icons/kuentro.png" alt="Kuentro" class="social-logo" width="28" height="28" loading="lazy"></span>
+                <span class="social-name">Kuentro</span>
+              </a>
+              <a href="https://www.instagram.com/mecbdesign_/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Seguir en Instagram">
+                <span class="social-icon"><img src="img/icons/instagram.png" alt="Instagram" class="social-logo" width="28" height="28" loading="lazy"></span>
+                <span class="social-name">Instagram</span>
+              </a>
+              <a href="https://www.behance.net/mecbdesing" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Ver portafolio en Behance">
+                <span class="social-icon"><img src="img/icons/behance.png" alt="Behance" class="social-logo" width="28" height="28" loading="lazy"></span>
+                <span class="social-name">Behance</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 MecbDesign - Miguel Camacho - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Volver arriba">
+    ↑
+  </button>
+
+  <!-- Manual de Identidad Modal -->
+  <div id="manual-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Manual de Identidad</h2>
+        <button class="modal-close" id="modal-close" aria-label="Cerrar modal">×</button>
+      </div>
+      <div class="modal-body">
+        <iframe src="docs/manualdeidentidadgráfica.pdf" class="manual-preview" title="Manual de Identidad"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Vista Previa de Imágenes -->
+  <div id="image-modal" class="modal image-modal">
+    <div class="modal-content image-modal-content">
+      <div class="modal-header">
+        <h2 id="image-modal-title">Vista Previa</h2>
+        <button class="modal-close" id="image-modal-close" aria-label="Cerrar vista previa">×</button>
+      </div>
+      <div class="modal-body image-modal-body">
+        <div class="image-container">
+          <img id="modal-image" src="" alt="Vista previa de imagen" class="modal-image">
+          <div class="image-navigation">
+            <button class="nav-btn prev-btn" id="modal-prev" aria-label="Imagen anterior">‹</button>
+            <button class="nav-btn next-btn" id="modal-next" aria-label="Siguiente imagen">›</button>
+          </div>
+          <div class="image-counter">
+            <span id="current-image">1</span> / <span id="total-images">1</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
